@@ -1,0 +1,15 @@
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\bin\Debug\net5.0\Lesson9_10.exe
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\bin\Debug\net5.0\Lesson9_10.deps.json
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\bin\Debug\net5.0\Lesson9_10.runtimeconfig.json
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\bin\Debug\net5.0\Lesson9_10.runtimeconfig.dev.json
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\bin\Debug\net5.0\Lesson9_10.dll
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\bin\Debug\net5.0\Lesson9_10.pdb
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\obj\Debug\net5.0\Lesson9_10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\obj\Debug\net5.0\Lesson9_10.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\obj\Debug\net5.0\Lesson9_10.AssemblyInfo.cs
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\obj\Debug\net5.0\Lesson9_10.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\obj\Debug\net5.0\Lesson9_10.dll
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\obj\Debug\net5.0\refint\Lesson9_10.dll
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\obj\Debug\net5.0\Lesson9_10.pdb
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\obj\Debug\net5.0\Lesson9_10.genruntimeconfig.cache
+C:\Users\USER\Desktop\c++\Lesson9_10\Lesson9_10\obj\Debug\net5.0\ref\Lesson9_10.dll
